@@ -1,0 +1,11 @@
+MetaTrader5
+pandas
+numpy
+pyarrow
+scipy
+statsmodels
+scikit-learn
+lightgbm
+matplotlib
+joblib
+pyyaml

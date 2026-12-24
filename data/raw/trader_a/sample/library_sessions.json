@@ -1,0 +1,16 @@
+{
+ "items": [
+  {
+   "id": "s1",
+   "name": "Asia"
+  },
+  {
+   "id": "s2",
+   "name": "London"
+  },
+  {
+   "id": "s3",
+   "name": "New York"
+  }
+ ]
+}

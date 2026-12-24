@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets and local settings
+.env
+*.cookie*
+.idea/
+.vscode/
+
+# Generated data: prices, features, labels, models, results. Only the synthetic sample journals are tracked.
+data/*
+!data/raw/
+!data/clean/
+data/raw/*
+!data/raw/trader_[abc]/
+data/clean/*
+!data/clean/trader_[abc].csv
+logs/
+experiments.csv
+
+# Generated notes and charts
+docs/**
+!docs/**/
+!docs/**/.gitkeep
